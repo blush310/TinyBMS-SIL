@@ -1,0 +1,315 @@
+{
+  "ecm_identification": {
+    "dataset": "LG-HG2 25\u00b0C UDDS (1 Hz)",
+    "q_nom_ah": 2.780379539440588,
+    "r0_mohm": 19.932354575711326,
+    "r1_mohm": 6.602775021607025,
+    "tau1_s": 7.336371385987061,
+    "r2_mohm": 19.79966284226595,
+    "tau2_s": 66.4706316191109,
+    "v_rmse_mv": 5.656037645304532,
+    "v_mae_mv": 3.743567247060759
+  },
+  "exp1_exp2_dynamic_soc": {
+    "udds_25c": {
+      "name": "LG-HG2 25\u00b0C UDDS (1 Hz)",
+      "n_samples": 15965,
+      "nominal": {
+        "cc": {
+          "rmse_pct": 0.02833030191475484,
+          "mae_pct": 0.0241338380339084,
+          "max_err_pct": 0.05217368353311047
+        },
+        "ekf": {
+          "rmse_pct": 0.45835113247166565,
+          "mae_pct": 0.3257186044322181,
+          "max_err_pct": 2.2900082688420547
+        },
+        "aekf": {
+          "rmse_pct": 0.15784235470663568,
+          "mae_pct": 0.12458922084910534,
+          "max_err_pct": 0.9490512288117703
+        }
+      },
+      "init_offset_20pct": {
+        "cc": {
+          "rmse_pct": 19.101658600297547,
+          "mae_pct": 18.831305643602345,
+          "max_err_pct": 20.002594530421046
+        },
+        "ekf": {
+          "rmse_pct": 0.45839965406935107,
+          "mae_pct": 0.32572588028866967,
+          "max_err_pct": 2.2900082688420547,
+          "conv_time_2pct_s": 0.0
+        },
+        "aekf": {
+          "rmse_pct": 0.15713323578592073,
+          "mae_pct": 0.12448623366451668,
+          "max_err_pct": 0.9209971575740328,
+          "conv_time_2pct_s": 0.0
+        }
+      }
+    },
+    "us06_25c": {
+      "name": "LG-HG2 25\u00b0C US06 (10 Hz)",
+      "n_samples": 6000,
+      "nominal": {
+        "cc": {
+          "rmse_pct": 0.7917480548366819,
+          "mae_pct": 0.6509863102596875,
+          "max_err_pct": 1.628850581631136
+        },
+        "ekf": {
+          "rmse_pct": 2.8208239079286526,
+          "mae_pct": 2.115634159290044,
+          "max_err_pct": 6.103490079846963
+        },
+        "aekf": {
+          "rmse_pct": 0.5935879858789853,
+          "mae_pct": 0.5011661380160827,
+          "max_err_pct": 1.4888944795470205
+        }
+      },
+      "init_offset_20pct": {
+        "cc": {
+          "rmse_pct": 20.591787357250368,
+          "mae_pct": 20.58487103959696,
+          "max_err_pct": 21.62885058163114
+        },
+        "ekf": {
+          "rmse_pct": 2.8080861813954856,
+          "mae_pct": 2.1012947946976714,
+          "max_err_pct": 6.115376266727946,
+          "conv_time_2pct_s": 0.0
+        },
+        "aekf": {
+          "rmse_pct": 0.5113386341184025,
+          "mae_pct": 0.4335860281429315,
+          "max_err_pct": 1.9151999710502299,
+          "conv_time_2pct_s": 0.0
+        }
+      }
+    },
+    "us06_10c": {
+      "name": "LG-HG2 10\u00b0C US06 (1 Hz)",
+      "n_samples": 3871,
+      "nominal": {
+        "cc": {
+          "rmse_pct": 0.012742754679048183,
+          "mae_pct": 0.009674380088960391,
+          "max_err_pct": 0.0351591086956371
+        },
+        "ekf": {
+          "rmse_pct": 3.764925052339461,
+          "mae_pct": 3.190748310460662,
+          "max_err_pct": 11.077285931109198
+        },
+        "aekf": {
+          "rmse_pct": 3.7994112300945933,
+          "mae_pct": 3.2156973227202994,
+          "max_err_pct": 9.639503317046094
+        }
+      },
+      "init_offset_20pct": {
+        "cc": {
+          "rmse_pct": 17.846626017707536,
+          "mae_pct": 17.07283206820425,
+          "max_err_pct": 20.02568985510682
+        },
+        "ekf": {
+          "rmse_pct": 3.767367836518711,
+          "mae_pct": 3.1952232521711155,
+          "max_err_pct": 11.077285931110309,
+          "conv_time_2pct_s": 129.0
+        },
+        "aekf": {
+          "rmse_pct": 3.802289247320973,
+          "mae_pct": 3.220452405656728,
+          "max_err_pct": 9.627390240867859,
+          "conv_time_2pct_s": 1072.0
+        }
+      }
+    }
+  },
+  "exp3_fault_robustness": {
+    "cc": {
+      "rmse_pct": 6.97170223814622,
+      "mae_pct": 6.086537110834676,
+      "max_err_pct": 11.848111920461115
+    },
+    "ekf": {
+      "rmse_pct": 1.766678423284157,
+      "mae_pct": 1.3196211321240245,
+      "max_err_pct": 9.586697285298406
+    },
+    "aekf": {
+      "rmse_pct": 0.6765882166625311,
+      "mae_pct": 0.511758058008592,
+      "max_err_pct": 2.1255435877196804
+    },
+    "aekf_vs_ekf_rmse_reduction_pct": 61.70280862972272,
+    "aekf_vs_cc_rmse_reduction_pct": 90.29522212006523
+  },
+  "exp4_embedded_c99": {
+    "python_aekf_us_per_step": 27.742142186125257,
+    "c99_f64_ekf_us_per_step": 0.04514876295870909,
+    "c99_f64_aekf_us_per_step": 0.05475728161026474,
+    "c99_f32_aekf_us_per_step": 0.04640776693222725,
+    "speedup_c99_f32_vs_python": 597.7909307000095,
+    "max_abs_diff_c99_f64_vs_py": 9.992007221626409e-16,
+    "max_abs_diff_c99_f32_vs_f64": 0.00014503091590412076,
+    "rmse_diff_c99_f32_vs_f64_pct": 0.0017344932958614652,
+    "ram_bytes_f32_ekf": 936,
+    "ram_bytes_f32_aekf": 1236,
+    "ram_bytes_f64_ekf": 1872,
+    "ram_bytes_f64_aekf": 2464
+  },
+  "exp5_nasa_soh_lobo_mean": {
+    "GPR": {
+      "rmse_pct": 2.5948841705477137,
+      "mae_pct": 1.8992911565462065,
+      "r2": 0.8976297045613639,
+      "ci95_coverage_pct": 76.63564017943379
+    },
+    "Ridge": {
+      "rmse_pct": 2.471225665265899,
+      "mae_pct": 2.170912037045094,
+      "r2": 0.9286922948275417,
+      "ci95_coverage_pct": NaN
+    },
+    "SVR": {
+      "rmse_pct": 3.72325943635178,
+      "mae_pct": 2.7044266574812683,
+      "r2": 0.8349116212459592,
+      "ci95_coverage_pct": NaN
+    }
+  },
+  "exp5_nasa_soh_per_cell": [
+    {
+      "test_cell": "B0005",
+      "model": "Ridge",
+      "rmse_pct": 1.5215095658638143,
+      "mae_pct": 1.1082138124041911,
+      "r2": 0.9739215869213559,
+      "ci95_coverage_pct": NaN
+    },
+    {
+      "test_cell": "B0005",
+      "model": "SVR",
+      "rmse_pct": 2.3911606766943505,
+      "mae_pct": 1.7540293515759018,
+      "r2": 0.9355905922344031,
+      "ci95_coverage_pct": NaN
+    },
+    {
+      "test_cell": "B0005",
+      "model": "GPR",
+      "rmse_pct": 1.342614423515994,
+      "mae_pct": 0.9627203109165545,
+      "r2": 0.9796935314525591,
+      "ci95_coverage_pct": 91.56626506024097
+    },
+    {
+      "test_cell": "B0006",
+      "model": "Ridge",
+      "rmse_pct": 4.196021226784069,
+      "mae_pct": 3.8030838995695952,
+      "r2": 0.8856356349744092,
+      "ci95_coverage_pct": NaN
+    },
+    {
+      "test_cell": "B0006",
+      "model": "SVR",
+      "rmse_pct": 7.365138733648115,
+      "mae_pct": 4.393629445968352,
+      "r2": 0.6476476002460767,
+      "ci95_coverage_pct": NaN
+    },
+    {
+      "test_cell": "B0006",
+      "model": "GPR",
+      "rmse_pct": 3.317287184810127,
+      "mae_pct": 2.1173352212410954,
+      "r2": 0.9285204990195193,
+      "ci95_coverage_pct": 90.96385542168674
+    },
+    {
+      "test_cell": "B0007",
+      "model": "Ridge",
+      "rmse_pct": 2.4612826721743266,
+      "mae_pct": 2.309105928356591,
+      "r2": 0.9051175456904063,
+      "ci95_coverage_pct": NaN
+    },
+    {
+      "test_cell": "B0007",
+      "model": "SVR",
+      "rmse_pct": 1.7669809304650224,
+      "mae_pct": 1.646738530018637,
+      "r2": 0.9510979971418377,
+      "ci95_coverage_pct": NaN
+    },
+    {
+      "test_cell": "B0007",
+      "model": "GPR",
+      "rmse_pct": 1.7555160301593522,
+      "mae_pct": 1.573801759971806,
+      "r2": 0.9517305310785781,
+      "ci95_coverage_pct": 52.69461077844312
+    },
+    {
+      "test_cell": "B0018",
+      "model": "Ridge",
+      "rmse_pct": 1.7060891962413844,
+      "mae_pct": 1.4632445078499987,
+      "r2": 0.9500944117239954,
+      "ci95_coverage_pct": NaN
+    },
+    {
+      "test_cell": "B0018",
+      "model": "SVR",
+      "rmse_pct": 3.369757404599632,
+      "mae_pct": 3.023309302362183,
+      "r2": 0.8053102953615192,
+      "ci95_coverage_pct": NaN
+    },
+    {
+      "test_cell": "B0018",
+      "model": "GPR",
+      "rmse_pct": 3.9641190437053817,
+      "mae_pct": 2.9433073340553704,
+      "r2": 0.7305742566947995,
+      "ci95_coverage_pct": 71.31782945736434
+    }
+  ],
+  "exp5_nasa_rul": {
+    "B0005": {
+      "start_cycle": 70,
+      "eol_soh": 0.72,
+      "true_eol_cycle": 111,
+      "pred_eol_cycle": 128,
+      "true_rul": 41,
+      "pred_rul": 58,
+      "rul_abs_error": 17
+    },
+    "B0006": {
+      "start_cycle": 60,
+      "eol_soh": 0.72,
+      "true_eol_cycle": 100,
+      "pred_eol_cycle": 100,
+      "true_rul": 40,
+      "pred_rul": 40,
+      "rul_abs_error": 0
+    },
+    "B0018": {
+      "start_cycle": 50,
+      "eol_soh": 0.72,
+      "true_eol_cycle": 83,
+      "pred_eol_cycle": 102,
+      "true_rul": 33,
+      "pred_rul": 52,
+      "rul_abs_error": 19
+    }
+  }
+}

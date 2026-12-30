@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+
+# C / CMake build outputs
+core_c/build/
+*.obj
+*.o
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+*.exe
+
+# Raw large datasets (downloaded via script; processed lightweight samples can be tracked)
+data/raw/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
